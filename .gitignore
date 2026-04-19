@@ -1,3 +1,10 @@
+myenv/
+.streamlit/
+__pycache__/
+*.pyc
+.env
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -154,11 +161,7 @@ cython_debug/
 
 
 
-myenv/
-.streamlit/
-__pycache__/
-*.pyc
-.env
+
 # PyCharm
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
 #  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
